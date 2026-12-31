@@ -38,6 +38,8 @@ The login screen has one-click buttons for all three. `bob`/`carol` sign in inst
 ## 3. Links
 
 | **Walkthrough video (3–5 min, unlisted)** | See `VIDEO_URL.txt` |
+|**Deployment Link**| https://collabdocs-beki.onrender.com
+
 
 ## 4. Feature status — what works end to end
 
