@@ -1,0 +1,15 @@
+# Render.com blueprint — free-tier deploy of CollabDocs.
+# No database needed: the app defaults to its built-in JSON file store.
+services:
+  - type: web
+    name: collabdocs
+    runtime: node
+    plan: free
+    buildCommand: npm run setup && npm run build
+    startCommand: npm run seed && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: JWT_SECRET
+        generateValue: true
